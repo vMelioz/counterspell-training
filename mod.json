@@ -1,0 +1,7 @@
+{
+  "slug": "counterspell-training",
+  "name": "Counterspell training",
+  "version": "0.1.1",
+  "language": "LANGUAGE_TYPESCRIPT",
+  "map": "dl_midtown"
+}
